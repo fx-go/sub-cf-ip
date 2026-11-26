@@ -1,0 +1,8 @@
+icook.tw:2096#HK 联通优选[icook.tw]
+www.visa.com.hk:2096#HK 联通优选[www.visa.com.hk]
+www.postman.com:2096#HK 联通优选[www.postman.com]
+cf.vvhan.com:2096#DE 联通优选[cf.vvhan.com]
+ping.pe:2083#HK 联通优选[ping.pe]
+cf.qq.ms:443#NL 联通优选[cf.qq.ms]
+www.galgamex.net:443#NL 联通优选[www.galgamex.net]
+cdn.cnno.de:2083#NL 联通优选[cdn.cnno.de]
